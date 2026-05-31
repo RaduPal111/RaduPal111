@@ -3,6 +3,10 @@
 # 👋 Hi, I'm Radu Pal
 ### Senior Software Engineer | Solutions Architect | Java & DevOps Enthusiast
 
+<p align="center">
+  <img src="https://github.com/RaduPal111/RaduPal111/blob/main/face.png" width="100%" />
+</p>
+
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&width=700&lines=Backend+%E2%9C%94+DevOps+%E2%9C%94+Cloud+%E2%9C%94+Architecture+%E2%9C%94+Automation+%E2%9C%94+Scalable+Systems"/>
 
 <br/>
